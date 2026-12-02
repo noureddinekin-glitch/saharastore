@@ -1,6 +1,6 @@
 export default function Header({ count, onOpenCart, menuOpen, setMenuOpen }) {
   return <>
-    <div className="announcement"><span>Livraison offerte dès 75 €</span><span className="announcement-dot">✦</span><span>Des composants pour vos idées</span></div>
+    <div className="announcement"><span>Livraison offerte dès 500 MAD</span><span className="announcement-dot">✦</span><span>Des composants pour vos idées</span></div>
     <header className="site-header">
       <a className="brand" href="#accueil"><span className="brand-mark">S<span>✳</span></span><span>SaharaStore</span></a>
       <nav className={`main-nav ${menuOpen?'mobile-open':''}`}>
